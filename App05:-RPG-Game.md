@@ -28,7 +28,7 @@ This app is a 2D Pacman-like game, where the player is prompted to walk around t
 # Game Testing
 ## Screen Shots (16 Marks)
 #Winning
-!(Winning)[https://github.com/BNU-Comp-Mauro/App05Game/tree/master/Images/Winning]
+![Winning](https://github.com/BNU-Comp-Mauro/App05Game/tree/master/Images/Winning.png)
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
