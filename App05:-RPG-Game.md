@@ -1,7 +1,6 @@
 # Description
 This app is a 2D Pacman-like game, where the player is prompted to walk around the screen and catch coins, which in turn increases the score. If the player is caught by the enemy sprite, the game ends and it will need to be restarted.
 
-![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
