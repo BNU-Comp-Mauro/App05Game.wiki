@@ -27,19 +27,19 @@ This app is a 2D Pacman-like game, where the player is prompted to walk around t
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 # Game Testing
 ## Screen Shots (16 Marks)
-##Start
+## Start
 
 ![Start](https://github.com/BNU-Comp-Mauro/App05Game/blob/master/Images/Start.png)
 
-##Middle
+## Middle
 
 ![Middle](https://github.com/BNU-Comp-Mauro/App05Game/blob/master/Images/Middle.png)
 
-##Winning
+## Winning
 
 ![Winning](https://github.com/BNU-Comp-Mauro/App05Game/blob/master/Images/Winning.png)
 
-##Losing
+## Losing
 
 ![Losing](https://github.com/BNU-Comp-Mauro/App05Game/blob/master/Images/Losing.png)
 
