@@ -2,26 +2,20 @@
 This app is a 2D Pacman-like game, where the player is prompted to walk around the screen and catch coins, which in turn increases the score. If the player is caught by the enemy sprite, the game ends and it will need to be restarted.
 
 # General Requirements (16 Marks) 
-*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
-The game must contain the following general features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-2. As the player proceeds their score can be increased by certain acts.
-3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-4. There should be graphical setting or background for the game.
-5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
-6. One extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
-7. If working in teams the game must contain one level for each team member (e.g. team of 3 needs three levels)
+1. Player sprite moves around in 4 directions.
+2. Score increases when coins are grabbed.
+3. Simple grass-like game background.
+4. Collision detection with enemy sprite.
+5. Enemy sprite moves around in all directions (rotation).
+6. Enemy sprite chases player around, trying to stop it from winning.
 
 #  Extra Features
-By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
+
 1. Player or other Sprite moves in all directions.
 2. Sprites with a single animation
 3. Sprites with one animation for each of 4 directions.
 4. Sprites with unlimited animations.
-5. Firing projectiles or spawning enemies.
-6. Spawning animated enemies.     
 
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
